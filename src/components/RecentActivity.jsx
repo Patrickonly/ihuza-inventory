@@ -44,7 +44,7 @@ const RecentActivity = () => {
     <div className="bg-white dark:bg-gray-800 rounded-xl p-6 shadow-sm border border-gray-200 dark:border-gray-700">
       <div className="flex justify-between items-center mb-4">
         <h2 className="text-lg font-semibold text-gray-900 dark:text-white">Recent Activity</h2>
-        <a href="#" className="text-sm text-gray-500 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400">View all</a>
+        <button onClick={() => {}} className="text-sm text-gray-500 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400">View all</button>
       </div>
       <div className="space-y-4">
         {activities.map((activity, index) => (

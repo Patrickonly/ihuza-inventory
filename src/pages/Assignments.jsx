@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faSearch, faFilter, faDownload, faEdit, faTrash, faEye, faClipboardList, faCheckCircle, faClock, faExclamationCircle, faCheck, faTimes } from '@fortawesome/free-solid-svg-icons';
+import { faSearch, faFilter, faDownload, faEdit, faTrash, faClipboardList, faCheckCircle, faClock, faExclamationCircle } from '@fortawesome/free-solid-svg-icons';
 import { toast } from 'react-toastify';
 
 const Assignments = () => {

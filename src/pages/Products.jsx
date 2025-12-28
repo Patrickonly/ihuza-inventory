@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faSearch, faFilter, faDownload, faEdit, faTrash, faEye, faBox, faCheck, faTimes } from '@fortawesome/free-solid-svg-icons';
+import { faSearch, faFilter, faDownload, faEdit, faTrash, faBox } from '@fortawesome/free-solid-svg-icons';
 import { toast } from 'react-toastify';
 
 const Products = () => {
@@ -26,7 +26,6 @@ const Products = () => {
   const generateProducts = () => {
     const products = [];
     const categories = ['Electronics', 'Furniture', 'Clothing', 'Food', 'Books', 'Toys', 'Sports', 'Beauty'];
-    const statuses = ['In Stock', 'Low Stock', 'Out of Stock'];
     const brands = ['BrandA', 'BrandB', 'BrandC', 'BrandD', 'BrandE'];
     
     for (let i = 1; i <= 100; i++) {
